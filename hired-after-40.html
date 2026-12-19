@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}[hidden]{display:none!important}</style><script src="https://gumroad.com/js/gumroad.js"></script></head><body>
+<title>Hired After 40</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Hired After 40: a 90-day plan with resume, LinkedIn and outreach templates for experienced professionals getting back to work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
+<style>
+/* Layout: one-product sales page in the Wonderfolio "Ink & Marigold" look. Hero with book + launch list, problem, what's inside, templates, FAQ, final CTA. Single light look by choice. */
+:root{
+  --ink:#1F2A44; --soft:#56607A; --line:#E3E7F0; --wash:#F4F6FB; --bg:#FFFFFF; --gold:#F2B441; --gold-wash:#FDF3DD; --blue:#3C5BA9;
+  --body:"Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif; color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.narrow{max-width:720px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header.top{background:var(--ink)}
+header.top .wrap{display:flex;align-items:center;gap:16px;padding-block:14px}
+.logo{text-decoration:none;font-weight:800;font-size:20px;color:#fff}.logo span{color:var(--gold)}
+header.top a.back{margin-left:auto;color:#D7DDEC;font-size:14px;text-decoration:none}
+.hero{background:var(--wash)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-block:56px}
+.kick{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+h1{font-weight:800;font-size:clamp(36px,5vw,56px);line-height:1.05;letter-spacing:-.025em;margin:10px 0 0;text-wrap:balance}
+h1 mark{background:var(--gold);color:var(--ink);padding:0 8px;border-radius:8px}
+.hero p.lead{color:var(--soft);font-size:19px;margin:16px 0 0;max-width:46ch}
+.price{display:flex;align-items:baseline;gap:12px;margin-top:22px}
+.price b{font-size:34px;font-weight:800}
+.price s{color:var(--soft)}
+.price span{font-size:14px;font-weight:700;background:var(--gold-wash);padding:4px 10px;border-radius:999px}
+form.list{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;max-width:520px}
+form.list input{flex:1 1 220px;min-width:0;font:16px var(--body);padding:14px 18px;border-radius:999px;border:1px solid #D5DAE6;background:#fff;color:var(--ink)}
+form.list button,.cta{font:800 16px var(--body);padding:14px 24px;border-radius:999px;border:0;background:var(--ink);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+.msg{flex-basis:100%;font-size:14px;color:var(--soft);margin:4px 0 0;min-height:1.2em}
+.small{font-size:14px;color:var(--soft);margin-top:10px}
+section{padding-block:56px}
+h2{font-weight:800;font-size:clamp(26px,3.4vw,34px);letter-spacing:-.015em;margin:6px 0 16px;text-wrap:balance}
+.pain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.pain div{background:var(--wash);border-radius:16px;padding:20px;min-width:0}
+.pain b{display:block;margin-bottom:4px}
+.pain p{margin:0;color:var(--soft);font-size:15px}
+ol.chap{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px;counter-reset:c}
+ol.chap li{counter-increment:c;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;border-bottom:1px solid var(--line);padding-bottom:12px}
+ol.chap li::before{content:counter(c,decimal-leading-zero);font-weight:800;color:var(--blue);font-size:15px;padding-top:2px}
+ol.chap b{display:block}
+ol.chap span{color:var(--soft);font-size:15px}
+.kit{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}
+.kit div{border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}
+.kit b{display:block;font-size:16px}
+.kit p{margin:4px 0 0;color:var(--soft);font-size:14px}
+.avatar{width:96px;height:96px;border-radius:50%;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-weight:800;font-size:34px}
+details{border-bottom:1px solid var(--line);padding-block:16px}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--soft);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:8px 0 0;color:var(--soft)}
+.final{background:var(--ink);color:#fff;text-align:center}
+.final p{color:#C7CEE0}
+.final form.list{margin:22px auto 0}
+.final form.list input{border:0}
+.final form.list button{background:var(--gold);color:var(--ink)}
+.final .msg{color:#C7CEE0}
+footer{font-size:14px;color:var(--soft)}
+footer .wrap{padding-block:28px 40px}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero img{max-width:360px;margin:0 auto}.pain{grid-template-columns:1fr}.kit{grid-template-columns:repeat(2,minmax(0,1fr))}</style>
+
+<header class="top"><div class="wrap"><a class="logo" href="index.html">wonderfolio<span>.</span></a><a class="back" href="index.html">← All printables &amp; books</a></div></header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <div class="kick">New ebook · launching 2 December</div>
+        <h1>Hired <mark>After 40</mark></h1>
+        <p class="lead">A 90-day plan for experienced professionals to get back to work: reposition your story, rebuild your resume and LinkedIn, and reach the people who actually hire.</p>
+        <div class="price"><b>$19</b><s>$27</s><span>Launch price for the list</span></div>
+        <form class="list" id="list1" name="hired-after-40-list" method="POST" data-netlify="true" netlify-honeypot="company">
+          <input type="hidden" name="form-name" value="hired-after-40-list">
+          <p hidden><label>Company <input name="company"></label></p>
+          <label for="e1" style="position:absolute;left:-9999px">Email address</label>
+          <input type="email" id="e1" name="email" placeholder="Your email address" required>
+          <button type="submit">Get the launch price</button>
+          <p class="msg" aria-live="polite"></p>
+        </form>
+        <p class="small">We'll email you once on launch day with the $19 link. No spam.</p>
+      </div>
+      <img src="img/ebook1.webp" alt="Hired After 40 ebook cover" width="1200" height="1200">
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="kick">Sound familiar?</div>
+      <h2>Twenty years of experience, and the search still stalls</h2>
+      <div class="pain">
+        <div><b>Applications vanish</b><p>Hundreds of online applications, few replies. Senior roles are rarely filled from a job board.</p></div>
+        <div><b>"Overqualified"</b><p>Your resume reads like a long history, not an answer to the hiring manager's problem.</p></div>
+        <div><b>Money pressure</b><p>Every month without income makes the search feel harder. You need a plan and a bridge.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:8px">
+    <div class="wrap narrow">
+      <div class="kick">What's inside</div>
+      <h2>Eight chapters, one 90-day plan</h2>
+      <ol class="chap">
+        <li><div><b>The reset</b><span>Why searches stall after 40 and what has changed in how companies hire.</span></div></li>
+        <li><div><b>Your 30-second story</b><span>Turn 20+ years into a clear answer to "why you, for this role".</span></div></li>
+        <li><div><b>A resume that gets read</b><span>Pass applicant tracking systems and a busy hiring manager's first glance.</span></div></li>
+        <li><div><b>LinkedIn, rebuilt</b><span>Headline, About section and activity that bring recruiters to you.</span></div></li>
+        <li><div><b>The hidden job market</b><span>Outreach scripts for former colleagues, recruiters and hiring managers.</span></div></li>
+        <li><div><b>Senior-level interviews</b><span>Stories that prove impact, salary conversations and handling age questions.</span></div></li>
+        <li><div><b>Bridge income</b><span>Consulting, contract and remote project work while you search.</span></div></li>
+        <li><div><b>Your 90-day tracker</b><span>Weekly targets, follow-ups and a pipeline you can see.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section style="padding-top:8px">
+    <div class="wrap">
+      <div class="kick">Templates included</div>
+      <h2>Ready to use, not just to read</h2>
+      <div class="kit">
+        <div><b>Resume template</b><p>Editable in Word and Google Docs.</p></div>
+        <div><b>LinkedIn checklist</b><p>Section by section, with examples.</p></div>
+        <div><b>12 outreach scripts</b><p>Email and LinkedIn messages to copy and adapt.</p></div>
+        <div><b>90-day tracker</b><p>Printable and spreadsheet versions.</p></div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <section style="padding-top:8px">
+    <div class="wrap narrow">
+      <div class="kick">Questions</div>
+      <h2>Good to know</h2>
+      <details><summary>Who is this for?</summary><p>Managers and specialists with 15+ years of experience who are between roles or planning a move. Examples lean on retail, sourcing and corporate roles, but the plan works across industries.</p></details>
+      <details><summary>What format is it?</summary><p>A PDF ebook plus editable templates, delivered instantly by email after purchase.</p></details>
+      <details><summary>When does it launch?</summary><p>2 December. Join the list to get the $19 launch price; the regular price is $27.</p></details>
+      <details><summary>Is this career coaching?</summary><p>No. It is a self-guided plan with templates. It does not guarantee a job offer.</p></details>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap narrow">
+      <h2 style="color:#fff">Start your 90-day comeback</h2>
+      <p>Join the launch list and get Hired After 40 for $19 on 2 December.</p>
+      <form class="list" id="list2" name="hired-after-40-list" method="POST" data-netlify="true" netlify-honeypot="company">
+        <input type="hidden" name="form-name" value="hired-after-40-list">
+        <p hidden><label>Company <input name="company"></label></p>
+        <label for="e2" style="position:absolute;left:-9999px">Email address</label>
+        <input type="email" id="e2" name="email" placeholder="Your email address" required>
+        <button type="submit">Get the launch price</button>
+        <p class="msg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Wonderfolio Studio · <a href="index.html">Shop printables</a></div></footer>
+
+<script>
+// Launch list: saved by Netlify Forms on the live site. After launch, swap the forms for a Buy button (BUY_URL).
+const BUY_URL = "";
+document.querySelectorAll("form.list").forEach(f => f.addEventListener("submit", async e => {
+  e.preventDefault(); const msg = f.querySelector(".msg");
+  if (!/netlify\.app$|wonderfolio/i.test(location.hostname)) { msg.textContent = "The launch list works on the live website."; return; }
+  try {
+    const r = await fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: new URLSearchParams(new FormData(f)).toString() });
+    if (!r.ok) throw 0; f.reset(); msg.textContent = "You're on the list. Watch your inbox on 2 December.";
+  } catch (err) { msg.textContent = "That didn't go through. Please try again."; }
+}));
+if (BUY_URL) document.querySelectorAll("form.list").forEach(f => { f.outerHTML = `<a class="cta" href="${BUY_URL}">Buy now · $19</a>`; });
+</script>
+
+</body></html>
